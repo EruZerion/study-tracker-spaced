@@ -9,6 +9,12 @@ reports retention, streaks and a seven-day forecast.
 - **Interface:** `argparse` CLI, runnable as `python -m study`
 - **License:** MIT
 
+## 📸 Preview
+
+![preview](docs/preview-study-tracker-spaced.png)
+
+Keluaran nyata dari `python -m study add`, `review --rating 5` dan `stats` (database demo sementara).
+
 ## Why
 
 Most spaced-repetition apps are heavy web products or phone apps. This one is a
